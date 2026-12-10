@@ -5,13 +5,16 @@ Proyek desain antarmuka web (front-end) bertema Ferrari yang dibangun menggunaka
 🖼️ Tampilan Website (Preview)
 
 
-1. Halaman Utama (halaman.png)
+## 🖼️ Tampilan Website (Preview)
 
+### 1. Halaman Utama (Hero & Speed)
+![Halaman Utama](hero.png)
 
-2. Koleksi & Spesifikasi Model (collection.png)
+### 2. Koleksi & Spesifikasi Model (`collection.html`)
+![Koleksi Ferrari](collection.png)
 
-
-3. Lini Masa Sejarah (heritage.png)
+### 3. Lini Masa Sejarah (`heritage.html`)
+![Sejarah Ferrari](heritage.png)
 
 
 ✨ Halaman & Fitur
